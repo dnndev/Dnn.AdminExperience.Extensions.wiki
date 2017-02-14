@@ -22,4 +22,4 @@ Help will give you the list of commands you can enter. There are various types o
 
 
 
-![Prompt Help Commands Screen](https://kwdzlw.bl3302.livefilestore.com/y3mo4-b56f1vvTnx-ENS1YpcDmSfiO5bJXGne7J6oNU_jtfzgf3OuUrNgU9BQbchcVtmR4oDtjbqNZu4ivH_2ciKhzdTt6ClLH_hJbL5b1fB1ggJgoQ6AvjvSM7lpLwb0I3-L8jdbgLT9kEuXQLc-zcJTsIcRhOcd1JYgCLydg87OU?width=868&height=1880&cropmode=none)
+![Prompt Help Commands Screen](https://kwdzlw.bl3302.livefilestore.com/y3mUf5tz39k5wZRXh2pBtbc8td1erIF6h42w_1orW0cvi8gYxQqKsVo6v0hHyuxQ3oH1-fdf5O53pHXvfimD7_TShQyiIr01e6om_bJIGGGsCuzAOYLEBJTORuw9VsRgHHH-FzpBCwl2P2Ec4AfcD_J3szn3r570HZNJDm4k0sGQC0?width=868&height=700&cropmode=none)
