@@ -8,9 +8,9 @@ Help will give you the list of commands you can enter in Prompt. There are vario
 
 Prompt Command Types:
 * [Page Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Page-Commands)
-* User Commands
-* Module Commands
-* Host Commands
-* Portal Commands
-* Role Commands
-* Scheduler Commands
+* [User Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/User-Commands)
+* [Module Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Module-Commands)
+* [Host Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Host-Commands)
+* [Portal Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Portal-Commands)
+* [Role Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Role-Commands)
+* [Scheduler Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Scheduler-Commands)
