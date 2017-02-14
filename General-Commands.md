@@ -1,0 +1,9 @@
+* help
+* clh
+* cls
+* clear-history
+* clear-screen
+* config
+* goto
+* reload
+* set-module
