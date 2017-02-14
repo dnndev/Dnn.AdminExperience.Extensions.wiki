@@ -24,3 +24,8 @@ Help will give you the list of commands you can enter. There are various types o
 
 ### Command History  
 Prompt also remembers your history of commands (unless you clear them). To access your previous commands simply press the Up arrow on your keyboard.
+
+### Overview Video  
+For a brief video overview check out the below video  
+
+[![DNN Prompt Overview Video](https://img.youtube.com/vi/0JmvLSbg1b0/0.jpg)](https://www.youtube.com/watch?v=0JmvLSbg1b0)
