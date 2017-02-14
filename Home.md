@@ -7,7 +7,7 @@ Type 'help' in Prompt to get started
 Help will give you the list of commands you can enter in Prompt. There are various types of commands and we will group them by section below and update this page when new commands become available.
 
 Prompt Command Types:
-* Page Commands
+* [Page Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Page-Commands)
 * User Commands
 * Module Commands
 * Host Commands
