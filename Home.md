@@ -1,1 +1,1 @@
-Welcome to the Dnn.AdminExperience.Extensions wiki!
+Welcome to the Prompt wiki!
