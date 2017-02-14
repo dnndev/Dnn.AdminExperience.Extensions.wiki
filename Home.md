@@ -18,4 +18,6 @@ Help will give you the list of commands you can enter. There are various types o
 * [Host Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Host-Commands)
 * [Portal Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Portal-Commands)
 * [Role Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Role-Commands)
-* [Scheduler Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Scheduler-Commands)
+* [Scheduler Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Scheduler-Commands)  
+
+![Prompt Help Commands Screen](https://kwdzlw.bl3302.livefilestore.com/y3mo4-b56f1vvTnx-ENS1YpcDmSfiO5bJXGne7J6oNU_jtfzgf3OuUrNgU9BQbchcVtmR4oDtjbqNZu4ivH_2ciKhzdTt6ClLH_hJbL5b1fB1ggJgoQ6AvjvSM7lpLwb0I3-L8jdbgLT9kEuXQLc-zcJTsIcRhOcd1JYgCLydg87OU?width=868&height=1880&cropmode=none)
