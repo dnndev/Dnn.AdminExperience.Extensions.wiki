@@ -20,7 +20,7 @@ _**Parameter**_
  * **Required**: Yes
  * **Description:** A valid path to the installable file on the webserver
 
-Example usage: _new-extension --path "/DesktopModules/MyModule/Install/Install.aspx"_
+Example usage: _new-extension "/DesktopModules/MyModule/Install/Install.aspx"_
 ***
 ### restart-application
 Restarts the DNN instance
