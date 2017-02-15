@@ -29,7 +29,7 @@ Retrieves details about the specified page
  * **Description:** The Page/Tab ID of the page's parent in the page hierarchy  
 
 Example usages:  
-* _"get-page"_ - Gets info on the current paged
+* _"get-page"_ - Gets info on the current page
 * _"get-page 72"_ - Gets info on the page with pageid 72
 * _"get-page --name "Home""_ - Gets info on the page with the name "Home"  
 * _"get-page --name "Page 1a" --parentid 72"_ - Gets info on the page named "Page 1a" who has a parent page with the id of 72
@@ -141,7 +141,7 @@ _**Parameters**_
   
 Example usage(s):
 * _"new-page "My New Page"_ - Creates a new page named "My New Page" by implicitly using the --name parameter. 
-* _"new-page --name "My New Page" --title "Prompt's Page Title" --keywords "Prompt, DNN, DotNetNuke"_ - Creates a new paged named "My New Page" with keywords "Prompt, DNN, & DotNetNuke"    
+* _"new-page --name "My New Page" --title "Prompt's Page Title" --keywords "Prompt, DNN, DotNetNuke"_ - Creates a new page named "My New Page" with keywords "Prompt, DNN, & DotNetNuke"    
   
 ***
 ### set-page
