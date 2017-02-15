@@ -11,7 +11,33 @@
 Retrieves details about the specified user
 ***
 ### list-users
-Retrieves a list of users based on the specified criteria
+Retrieves a list of users based on the specified criteria  
+  
+_**Parameters**_  
+--email  
+--role  
+--username    
+  
+* email 
+ * **Type:** String
+ * **Required:** Yes
+ * **Description:** A search pattern to search for in the user's email address. You can use the asterisk ( * ) as a wildcard to signify 0 or more characters
+  
+* role 
+ * **Type:** String
+ * **Required:** Yes
+ * **Description:** The name of the DNN Security Role whose members you'd like to list. IMPORTANT: wildcard searching is NOT enabled for this flag at this time. Role names are case-insensitive but spacing must match.
+  
+* username  
+ * **Type:** String
+ * **Required:** Yes
+ * **Description:** A search pattern to search for in the username. You can use the asterisk ( * ) as a wildcard to signify 0 or more characters
+  
+Example usage(s):
+*_"list-users"_ - Lists all users in the current portal   
+*_"list-users jsmith@sample.com"_ - Lists any users with the email address of jsmith@sample.com
+*_"list-users --username jsmith"_ - Lists the user with the username jsmith
+   
 ***
 ## new-user
   
