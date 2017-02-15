@@ -14,4 +14,11 @@ We believe Prompt will become a fundamental tool for DNN Admins going forward. A
 
 1. Copy the `main.css` file to `/DesktopModules/Admin/Dnn.PersonaBar/css/`. When prompted to replace the existing file, select Yes.
 2. Copy each of the SVG files to `/DesktopModules/Admin/Dnn.PersonaBar/images/`.
-3. You may need to restart the website and/or clear the site's cache before the icon will show up.
+3. You may need to restart the website and/or clear the site's cache before the icon will show up.  
+
+### Note
+If you still are unable to see the icon navigate in your browser to the icon location within your site, which should be something like `YOURSITEURL/DesktopModules/admin/Dnn.PersonaBar/images/nav_prompt.svg`.  
+  
+If you see an error (something about a _pjax transient attribute_) just refresh the page and you should see the icon. You will have to do this for each SVG file.
+  
+As this is an alpha release, we acknowledge that this is a bit "flaky" and we are working to ensure a smooth install process in future releases. 
