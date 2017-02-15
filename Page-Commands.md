@@ -7,7 +7,33 @@
 * [purge-page](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Page-Commands#purge-page)
 
 ### get-page 
-Retrieves details about the specified page
+Retrieves details about the specified page  
+  
+  _**Parameters**_  
+--name  
+--id  
+--parentid  
+  
+* name 
+ * **Type:** String
+ * **Description:** The name (not title) of the page.  
+  
+* id 
+ * **Type:** Integer
+ * **Required**: Yes
+ * **Description:** Explicitly specifies the Page ID to retrieve. Use of the flag is not required. You can simply provide the ID value as the first argument.
+  
+* parentid 
+ * **Type:** Integer
+ * **Required**: Yes
+ * **Description:** The Page/Tab ID of the page's parent in the page hierarchy  
+
+ Example usages:  
+* _"get-page"_ - Gets info on the current paged
+* _"get-page 72"_ - Gets info on the page with pageid 72
+* _"get-page --name "Home""_ - Gets info on the page with the name "Home"  
+* _"get-page --name "Page 1a" --parentid 72"_ - Gets info on the page named "Page 1a" who has a parent page with the id of 72
+  
 ***
 ### list-pages
 Retrieves a list of pages based on the specified criteria
