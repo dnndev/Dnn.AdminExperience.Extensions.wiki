@@ -280,7 +280,7 @@ Permanently deletes a page from the DNN Recycle Bin
  * **Required:** See notes  
  * **Description:** When you want to restore all child pages of a certain page, use this flag and specify the parent's Page ID. Required if --id and --name are not specified. 
     
-Example usage(s):
+Example usage(s):  
 *_"purge-page 999"_ - Permanently removes the page with pageid 999  
 *_"purge-page --name "Page1""_ - Permanently removes the page with the name of "Page1"
 *_"purge-page --parentid 999"_ - Permanently removes all pages with the common parent page that has the pageid of 999
