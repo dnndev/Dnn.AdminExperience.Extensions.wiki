@@ -1,12 +1,12 @@
-* help
-* clh
-* cls
-* clear-history
-* clear-screen
-* config
-* goto
-* reload
-* set-module
+* [help](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands#help)
+* [clh](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands#clh)
+* [cls](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands#cls)
+* [clear-history](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands#clear-history)
+* [clear-screen](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands#clear-screen)
+* [config(https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands#config)
+* [goto](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands#goto)
+* [reload](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands#reload)
+* [set-module](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands#set-module)
 
 ### help 
 Retrieves the list of available commands
