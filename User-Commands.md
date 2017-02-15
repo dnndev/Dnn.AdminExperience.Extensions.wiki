@@ -73,13 +73,53 @@ _**Parameters**_
   
 ***
 ### delete-user
-Deletes the specified user, but the user can still be recovered as it has not yet been "purged" (a soft delete)
+Deletes the specified user, but the user can still be recovered as it has not yet been "purged" (a soft delete)  
+  
+_**Parameters**_  
+--id  
+--notify  
+  
+* id 
+ * **Type:** Integer
+ * **Required:** Yes
+ * **Description:** The user's User ID. If the flag is not used, then the user's ID must be the first argument.
+  
+* notify 
+ * **Type:** Boolean
+ * **Required:** No
+ * **Default:** False
+ * **Description:** The user's User ID. If the flag is not used, then the user's ID must be the first argument.
+
+ Example usage: _"delete-user 345 --notify true"_ - Deletes the user with user id of 345 and sends a notification email to the user
+   
+  
 ***
 ### purge-user
-Permanently deletes the user that has previously been marked as "deleted" (a hard delete)
+Permanently deletes the user that has previously been marked as "deleted" (a hard delete)  
+  
+_**Parameters**_  
+--id  
+  
+* id 
+ * **Type:** Integer
+ * **Required:** Yes
+ * **Description:** The user's User ID. If the flag is not used, then the user's ID must be the first argument.
+  
+Example usage: _"purge-user 345"_ - Permanently deletes the user with user id 345.   
+  
 ***
 ### restore-user
-Recovers a user that is marked as "deleted" (soft-deleted) but has not yet been purged
+Recovers a user that is marked as "deleted" (soft-deleted) but has not yet been purged  
+  
+_**Parameters**_  
+--id  
+  
+* id 
+ * **Type:** Integer
+ * **Required:** Yes
+ * **Description:** The user's User ID. If the flag is not used, then the user's ID must be the first argument.
+  
+Example usage: _"restore-user 345"_ - Restores the user with id 345. If the user hasn't been deleted, you will receive a message indicating there is nothing to restore. If the user has already been purged (or 'removed' via DNN's user interface, you will receive a 'user not found' message.     
 ***
 ### add-roles
 Add one or more DNN Security Roles to a user
