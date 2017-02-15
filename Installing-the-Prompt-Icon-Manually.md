@@ -2,15 +2,13 @@ We believe Prompt will become a fundamental tool for DNN Admins going forward. A
 
 ## Download the Following Files
 
-### The Persona Bar `main.css` file
-https://raw.githubusercontent.com/dnndev/Dnn.AdminExperience.Library/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/css/main.css
+* CSS File
+ * [Persona Bar 'main.css' file](https://raw.githubusercontent.com/dnndev/Dnn.AdminExperience.Library/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/css/main.css)
 
-### 3 SVG Files 
-https://github.com/dnndev/Dnn.AdminExperience.Library/blob/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/images/nav_prompt.svg
-
-https://github.com/dnndev/Dnn.AdminExperience.Library/blob/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/images/nav_prompt_pending.svg
-
-https://github.com/dnndev/Dnn.AdminExperience.Library/blob/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/images/nav_prompt_selected.svg
+* SVG Files 
+ * [nav_prompt.svg](https://github.com/dnndev/Dnn.AdminExperience.Library/blob/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/images/nav_prompt.svg)
+ * [nav_prompt_pending.svg](https://github.com/dnndev/Dnn.AdminExperience.Library/blob/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/images/nav_prompt_pending.svg)
+ * [nav_prompt_selected](https://github.com/dnndev/Dnn.AdminExperience.Library/blob/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/images/nav_prompt_selected.svg)
 
 ## Install the Files
 
