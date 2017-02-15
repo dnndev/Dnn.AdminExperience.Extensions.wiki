@@ -11,6 +11,16 @@ Retrieves information about the DNN installation
 ***
 ### new-extension
 Installs an extension in the DNN instance
+  
+_**Parameter**_  
+--path  
+  
+* path: 
+ * **Type:** String
+ * **Required**: Yes
+ * **Description:** A valid path to the installable file on the webserver
+
+Example usage: _new-extension --path "/DesktopModules/MyModule/Install/Install.aspx"_
 ***
 ### restart-application
 Restarts the DNN instance
