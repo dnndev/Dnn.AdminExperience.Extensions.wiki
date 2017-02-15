@@ -145,10 +145,88 @@ Example usage(s):
   
 ***
 ### set-page
-Sets or updates properties of the specified page
+Sets or updates properties of the specified page  
+  
+  _**Parameters**_  
+--id  
+--name  
+--title  
+--url  
+--parentid  
+--description  
+--keywords  
+--visible  
+  
+* id 
+ * **Type:** Integer
+ * **Required:** No  
+ * **Default:** Current Page Id
+ * **Description:** The ID of the page you want to update. If not specified, the command will operate on the current page.  
+
+* name 
+ * **Type:** String  
+ * **Required:** No  
+ * **Description:** The name to use for the page.  
+  
+* title 
+ * **Type:** String  
+ * **Required:** No  
+ * **Description:** The display title for the page.  
+  
+* url 
+ * **Type:** String  
+ * **Required:** No 
+ * **Description:** A custom URL to use for the page. If not specified, the --name is used by DNN when creating the URL
+  
+* parentid 
+ * **Type:** String  
+ * **Required:** No 
+ * **Description:** If you want this to be the child of a page, specify that page's ID as the --parentid
+  
+* description 
+ * **Type:** String  
+ * **Required:** No 
+ * **Description:** The description to use for the page 
+  
+* keywords 
+ * **Type:** String  
+ * **Required:** No 
+ * **Description:** Keywords to use for the page
+  
+* visible 
+ * **Type:** Boolean  
+ * **Required:** No 
+ * **Description:** If true, the page will be visible in the site's navigation menu 
+
+Example usage(s):
+* _"set-page --title "My New Page Title" --name LandingPage1"_ - Updates properties on current page  
+* _"set-page --id 72 --parentid 79"_ - Changes the parent of a page    
+  
 ***
 ### delete-page
-Sends a page to the DNN Recycle Bin
+Sends a page to the DNN Recycle Bin  
+  
+_**Parameters**_  
+--id  
+--parentid  
+  
+* id 
+ * **Type:** Integer
+ * **Required:** Yes
+ * **Description:** Explicitly specifies the Page ID to delete. Use of the flag name is not required. You can simply provide the ID value as the first argument. Required if --parentid is not specified.
+  
+* parentid
+ * **Type:** Integer
+ * **Required:** See Description
+ * **Description:** When you want to delete all child pages of a certain page, use this flag and specify the parent's Page ID. Required if --id is not specified.
+
+ Example usage(s): 
+* _"delete-page 987"_ - Deletes page with the page id of 987
+* _"delete-page --parentid 987"_ - Deletes all first-level of children of the page with pageid 987. 
+
+## Note: At this time, Prompt will not allow you to delete any pages that have children.
+   
+  
 ***
 ### restore-page
 Recovers a page from the DNN Recycle Bin
