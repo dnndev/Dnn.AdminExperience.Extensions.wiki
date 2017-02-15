@@ -6,6 +6,7 @@
 * [restore-page](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Page-Commands#restore-page)
 * [purge-page](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Page-Commands#purge-page)
 
+***
 ### get-page 
 Retrieves details about the specified page  
   
