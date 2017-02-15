@@ -114,5 +114,4 @@ _**Parameters**_
  * **Description:** The name of the security role. This value is required. However, if you pass the name as the first argument after the command, you do not need to explicitly use the --name flag.  
   
 Example usage(s):  
-* _"new-role Content Creators"_ - Creates a new role named "Content Creators"  
-* _"new-role "General Public" --description "Role for all users" --public true --autoassign true"_ - Creates a new DNN Security role named "General Public" that is a publi
+* _"set-role 10 --name "Content Creators"_ - Updates the role with role id 10 to have the name of "Content Creators"
