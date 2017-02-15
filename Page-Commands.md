@@ -229,7 +229,60 @@ _**Parameters**_
   
 ***
 ### restore-page
-Recovers a page from the DNN Recycle Bin
+Recovers a page from the DNN Recycle Bin  
+  
+  _**Parameters**_  
+--id  
+--name  
+--parentid  
+  
+* id 
+ * **Type:** String
+ * **Required:** See notes  
+ * **Description:** Explicitly specifies the Page ID to delete. Use of the flag name is not required. You can simply provide the ID value as the first argument. Required if --parentid and --name are not specified.
+  
+* name 
+ * **Type:** String
+ * **Required:** See notes  
+ * **Description:** Specifies the name (not title) of the page that should be restored. This can be combined with --parentid to target a page name with a specific Parent page. Required if --parentid and --name are not specified.
+  
+* parentid 
+ * **Type:** String
+ * **Required:** See notes  
+ * **Description:** When you want to restore all child pages of a certain page, use this flag and specify the parent's Page ID. Required if --id and --name are not specified. 
+    
+ Example usage(s):
+*_"restore-page 999"_ - Restores the page with pageid 999  
+*_"restore-page --name "Page1""_ - Restores the page with the name of "Page1"
+*_"restore-page --parentid 999"_ - Restores all pages with the common parent page that has the pageid of 999
+
 ***
 ### purge-page
-Permanently deletes a page from the DNN Recycle Bin
+Permanently deletes a page from the DNN Recycle Bin  
+  
+  _**Parameters**_  
+--id  
+--name  
+--parentid  
+  
+* id 
+ * **Type:** String
+ * **Required:** See notes  
+ * **Description:** Explicitly specifies the Page ID to delete. Use of the flag name is not required. You can simply provide the ID value as the first argument. Required if --parentid and --name are not specified.
+  
+* name 
+ * **Type:** String
+ * **Required:** See notes  
+ * **Description:** Specifies the name (not title) of the page that should be restored. This can be combined with --parentid to target a page name with a specific Parent page. Required if --parentid and --name are not specified.
+  
+* parentid 
+ * **Type:** String
+ * **Required:** See notes  
+ * **Description:** When you want to restore all child pages of a certain page, use this flag and specify the parent's Page ID. Required if --id and --name are not specified. 
+    
+ Example usage(s):
+*_"purge-page 999"_ - Permanently removes the page with pageid 999  
+*_"purge-page --name "Page1""_ - Permanently removes the page with the name of "Page1"
+*_"purge-page --parentid 999"_ - Permanently removes all pages with the common parent page that has the pageid of 999
+  
+  
