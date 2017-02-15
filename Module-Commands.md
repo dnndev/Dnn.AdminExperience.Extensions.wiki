@@ -104,10 +104,62 @@ Example usages:
 
 ***
 ### move-module
-Moves a module to the specified page
+Moves a module to the specified page  
+  
+_**Parameters**_  
+--id  
+--pageid  
+--topageid  
+  
+* id 
+ * **Type:** Integer
+ * **Required**: Yes
+ * **Description:** Explicitly specifies the Module ID of the module to copy. Use of the flag is not required. You can simply provide the ID value as the first argument. 
+  
+* pageid 
+ * **Type:** Integer
+ * **Required**: Yes
+ * **Description:** The Page ID of the page that contains the module you want to copy. 
+  
+* topageid 
+ * **Type:** Integer
+ * **Required**: Yes
+ * **Description:** The Page ID of the target page. The page to which you want to copy the module.  
+  
+Example usage: _"move-moduel 358 --pageid 71 --topageid 75"_  
+  
 ***
 ### get-module
-Retrieves details about a single module
+Retrieves details about a single module  
+  
+_**Parameters**_  
+--id  
+  
+* id 
+ * **Type:** Integer
+ * **Required**: Yes
+ * **Description:** Explicitly specifies the Module ID of the module to copy. Use of the flag is not required. You can simply provide the ID value as the first argument. 
+  
+Example usage: _"get-module 359"_    
+  
 ***
 ### restore-module
-Recovers a module from the DNN Recycle Bin
+Recovers a module from the DNN Recycle Bin  
+  
+_**Parameters**_  
+--id 
+--pageid 
+  
+* id 
+ * **Type:** Integer
+ * **Required**: Yes
+ * **Description:** Explicitly specifies the Module ID of the module to retrieve. Use of the flag is not required. You can simply provide the ID value as the first argument.
+  
+* pageid 
+ * **Type:** Integer
+ * **Required**: Yes
+ * **Description:** The Page ID of the page on which the module you want to restore resided prior to deletion.
+
+  
+Example usage: _"restore-module 359 --pageid 71"_     
+  
