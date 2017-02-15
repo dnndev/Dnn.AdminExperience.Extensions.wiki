@@ -122,7 +122,35 @@ _**Parameters**_
 Example usage: _"restore-user 345"_ - Restores the user with id 345. If the user hasn't been deleted, you will receive a message indicating there is nothing to restore. If the user has already been purged (or 'removed' via DNN's user interface, you will receive a 'user not found' message.     
 ***
 ### add-roles
-Add one or more DNN Security Roles to a user
+Add one or more DNN Security Roles to a user  
+  
+_**Parameters**_  
+--id  
+--roles
+  
+* id 
+ * **Type:** Integer
+ * **Required:** Yes
+ * **Description:** User ID of user to which the roles will be added.    
+
+* roles   
+ * **Type:** String
+ * **Required:** Yes
+ * **Description:** Comma-delimited string of DNN role names to apply to user.  
+  
+Example usage: _"add-roles 87 --roles "Content Creators, All Users"_ - Adds the roles "Content Creators" and "All Users" to the user with the id of 87.
+  
 ***
 ### reset-password
-Sends a reset password email to the user
+Sends a reset password email to the user  
+  
+_**Parameters**_  
+--id  
+  
+* id 
+ * **Type:** Integer
+ * **Required:** Yes
+ * **Description:** User ID of user to send Reset Password link to.
+
+Example usage: _"reset-password 87"_ - Sends a password reset email to the user with user id 87     
+  
