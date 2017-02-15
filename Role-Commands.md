@@ -58,6 +58,11 @@ _**Parameters**_
  * **Required**: No
  * **Description:** A description of the role.  
   
+* id 
+ * **Type:** Integer
+ * **Required**: No
+ * **Description:** The ID of the security role. This value is required. However, if you pass the id as the first argument after the command, you do not need to explicitly use the --id flag.   
+  
 * name 
  * **Type:** String
  * **Required**: Yes
@@ -68,10 +73,46 @@ _**Parameters**_
  * **Required**: No
  * **Description:** The name of the security role. This value is required. However, if you pass the name as the first argument after the command, you do not need to explicitly use the --name flag.  
   
- Example usage(s):  
+Example usage(s):  
 * _"new-role Content Creators"_ - Creates a new role named "Content Creators"  
 * _"new-role "General Public" --description "Role for all users" --public true --autoassign true"_ - Creates a new DNN Security role named "General Public" that is a public role which new registrants are auto-assigned to    
   
 ***
 ### set-role
-Sets or updates properties of the specified DNN role
+Sets or updates properties of the specified DNN role  
+  
+_**Parameters**_  
+--autoassign  
+--description  
+--id  
+--name  
+--public    
+
+* autoassign 
+ * **Type:** Boolean
+ * **Required**: No
+ * **Description:** When true, this role will be automatically assigned to users of the site including existing users.
+  
+* description 
+ * **Type:** String
+ * **Required**: No
+ * **Description:** A description of the role.  
+  
+* id 
+ * **Type:** Integer
+ * **Required**: No
+ * **Description:** The ID of the security role. This value is required. However, if you pass the id as the first argument after the command, you do not need to explicitly use the --id flag.    
+  
+* name 
+ * **Type:** String
+ * **Required**: Yes
+ * **Description:** The name of the security role. This value is required. However, if you pass the name as the first argument after the command, you do not need to explicitly use the --name flag.  
+  
+* public 
+ * **Type:** Boolean
+ * **Required**: No
+ * **Description:** The name of the security role. This value is required. However, if you pass the name as the first argument after the command, you do not need to explicitly use the --name flag.  
+  
+Example usage(s):  
+* _"new-role Content Creators"_ - Creates a new role named "Content Creators"  
+* _"new-role "General Public" --description "Role for all users" --public true --autoassign true"_ - Creates a new DNN Security role named "General Public" that is a publi
