@@ -13,6 +13,8 @@ Retrieves details about the specified user
 ### list-users
 Retrieves a list of users based on the specified criteria  
   
+![DNN Prompt List-Users Command](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/List-Users.gif?ver=2017-02-15-230906-587)
+  
 _**Parameters**_  
 --email  
 --role  
