@@ -4,7 +4,7 @@ Prompt for DNN is a command line interface that makes administration of DNN site
 # Getting Started  
 Download prompt from this repository on GitHub [DNN Prompt](https://github.com/dnndev/Dnn.AdminExperience.Extensions/releases). Install Prompt into DNN just as you would any other extension. Upon installation Prompt becomes visible in the persona bar on the left-hand side of the screen and is only visible to host users. Click the prompt logo ( > ) and the prompt interface expands. Type 'help' in Prompt to get started  
   
-![Initial Prompt screen with 'help' inputted](https://kwdklw.bl3302.livefilestore.com/y3mF8VB5HV_jlx4qfPNAaivatLLUZVdHK4SItSl5xj9yf55lwVgVTdbkajUIUP0YQqvPxpJy3xOLEEqDOe2J1H7j9Kmprq4sTN9nHDpTTIttKXMKqsgbtQUpSTWo6pX_qLGUrqZ-OUwe__uE1HcSlUHlxqCyzNEebKw_TFzR9_d_9w?width=648&height=230&cropmode=none)  
+![Initial Prompt screen with 'help' inputted](https://kadplw.bl3302.livefilestore.com/y3mplIDIyG2jbByB8wpSF0C70cgi1wd8xfPqv5nQvr0io-kVj0RwBtUXZjlBq1Q9Jc3A_1O9Mc6DzIx4BOJanWJIgoCxVeDKRswhf4LcaLRtd6mW2hjZpdfnN_1fGEZ5PjNCgmv5W51VOz66xY3l2JQGcNdJgulNk7KQXMg16sGW5M?width=648&height=232&cropmode=none)  
 ### If You Cannot Locate Prompt After Installation 
 If you hover your mouse below the Settings button (the gear icon) on the Persona Bar you'll see an empty placeholder. That is the Prompt button. Prompt is currently in the Alpha release phase. It is being written to be incorporated into DNN Core. Because of this, the installation cannot create an icon on the Persona Bar itself. To install the icon, follow the [manual installation steps](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Installing-the-Prompt-Icon-Manually).
  
