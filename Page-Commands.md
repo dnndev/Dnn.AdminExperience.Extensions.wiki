@@ -38,6 +38,8 @@ Example usages:
 ***
 ### list-pages
 Retrieves a list of pages based on the specified criteria  
+  
+![DNN Prompt List-Pages Command](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/List-pages.gif?ver=2017-02-15-225724-077)
    
 _**Parameters**_  
 --deleted  
