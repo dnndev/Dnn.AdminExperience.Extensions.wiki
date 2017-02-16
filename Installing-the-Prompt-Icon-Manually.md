@@ -23,4 +23,4 @@ If you still are unable to see the icon navigate in your browser to the icon loc
   
 If you see an error (something about a _pjax transient attribute_) just refresh the page and you should see the icon. You will have to do this for each SVG file.
   
-As this is an alpha release, we acknowledge that this is a bit "flaky" and we are working to ensure a smooth install process in future releases. 
+As this is an alpha release, we acknowledge that this is a bit of a "flaky" method for making the icon show up and we are working to ensure a smooth install process in future releases. 
