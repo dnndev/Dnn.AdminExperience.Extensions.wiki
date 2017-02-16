@@ -13,7 +13,7 @@ If you hover your mouse below the Settings button (the gear icon) on the Persona
 # Prompt Commands
 Help will give you the list of commands you can enter. There are various types of commands which are grouped by section below. This page will be updated when new commands become available.
 
-![Prompt Help Commands](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/Prompt-help.gif)
+![Prompt Help Commands](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/Promp-Help.gif?ver=2017-02-15-223447-830)
 
 ## Prompt Command Types:
 * [General Commands](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands)
