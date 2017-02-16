@@ -1,4 +1,6 @@
-We believe Prompt will become a fundamental tool for DNN Admins going forward. As a result, we have written the project to be included in DNN Core and for the Prompt button to be placed in the "root" of the Persona Bar.  At the time of this writing there is no way to create a single installation file that will place an icon in the Persona Bar root, but here's how you can install it manually...
+We believe Prompt will become a fundamental tool for DNN Admins going forward. As a result, we have written the project to be included in DNN Core and for the Prompt button to be placed in the "root" of the Persona Bar.  At the time of this writing there is no way to create a single installation file that will place an icon in the Persona Bar root, but here's how you can install it manually...  
+  
+![DNN Prompt Icon](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/Prompt-Icon.png?ver=2017-02-15-231614-800)  
 
 ## Download the Following Files
 
