@@ -7,7 +7,9 @@
 Clears the server cache & reloads the page
 ***
 ### get-host
-Retrieves information about the DNN installation
+Retrieves information about the DNN installation  
+  
+![DNN Prompt Get-Host Command](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/Get-Host.gif?ver=2017-02-15-224534-133)
 ***
 ### new-extension
 Installs an extension in the DNN instance
