@@ -36,7 +36,9 @@ Example usage: _"delete-role 11"_ - Permanently deletes the security role that h
   
 ***
 ### list-roles
-Retrieves a list of DNN Security Roles for the portal  
+Retrieves a list of DNN Security Roles for the portal 
+  
+![DNN Prompt List-Roles Command](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/List-Roles.gif?ver=2017-02-15-230109-263) 
   
 ***
 ### new-role
