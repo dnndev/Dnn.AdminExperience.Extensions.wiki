@@ -68,6 +68,8 @@ Example usage: _"delete-module 345"_
 ### list-modules
 Retrieves a list of modules based on the specified criteria  
   
+![DNN Prompt List-Modules Command](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/List-Modules.gif?ver=2017-02-15-225416-830)
+  
 _**Parameters**_  
 --name  
 --title  
