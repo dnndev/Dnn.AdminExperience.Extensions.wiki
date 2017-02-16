@@ -27,6 +27,8 @@ Help will give you the list of commands you can enter. There are various types o
 
 ### Command History  
 Prompt also remembers your history of commands (unless you clear them). To access your previous commands simply press the Up arrow on your keyboard.
+  
+![Prompt Command History](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/Command-History.gif?ver=2017-02-15-224036-463)
 
 ### Overview Video  
 For a brief video overview check out the below video  
