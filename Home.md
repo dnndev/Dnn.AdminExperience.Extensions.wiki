@@ -31,7 +31,4 @@ Prompt also remembers your history of commands (unless you clear them). To acces
 ### Overview Video  
 For a brief video overview check out the below video  
 
-<a href="https://www.youtube.com/watch?v=0JmvLSbg1b0" target="new"><img src="https://img.youtube.com/vi/0JmvLSbg1b0/0.jpg" 
-alt="DNN Prompt Overview Video" width="480" height="360" border="10" /></a>
-
 [![DNN Prompt Overview Video](https://img.youtube.com/vi/0JmvLSbg1b0/0.jpg)](https://www.youtube.com/watch?v=0JmvLSbg1b0)
