@@ -9,7 +9,9 @@
 * [set-module](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/General-Commands#set-module)
 
 ### help 
-Retrieves the list of available commands
+Retrieves the list of available commands  
+  
+![Prompt Help](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/Promp-Help.gif?ver=2017-02-15-223447-830)
 ***
 ### clh
 Shortcut for clear-history
