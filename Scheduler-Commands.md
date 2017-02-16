@@ -18,7 +18,10 @@ _**Parameters**_
 
 ***
 ### list-tasks
-Retrieves a list of schedule items based on the specified criteria
+Retrieves a list of schedule items based on the specified criteria  
+  
+![DNN Prompt List-Tasks Command](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/List-Tasks.gif?ver=2017-02-15-230302-403)  
+
 ***
 ### set-task
 Sets or updates properties of the specified schedule task  
