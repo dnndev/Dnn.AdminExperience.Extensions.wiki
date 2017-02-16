@@ -4,7 +4,7 @@ Prompt for DNN is a command line interface that makes administration of DNN site
 # Getting Started  
 Download prompt from this repository on GitHub [DNN Prompt](https://github.com/dnndev/Dnn.AdminExperience.Extensions/releases). Install Prompt into DNN just as you would any other extension. Upon installation Prompt becomes visible in the persona bar on the left-hand side of the screen and is only visible to host users. Click the prompt logo ( > ) and the prompt interface expands. Type 'help' in Prompt to get started  
   
-![Initial Prompt screen with 'help' inputted](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/Prompt-blinky.gif?ver=2017-02-15-221032-633)  
+![Initial Prompt screen with 'help' inputted](http://clintpatterson.com/Portals/1/Images/Prompt-Gifs/Prompt-blinky.gif?ver=2017-02-15-221209-507)  
 ### If You Cannot Locate Prompt After Installation 
 If you hover your mouse below the Settings button (the gear icon) on the Persona Bar you'll see an empty placeholder. That is the Prompt button. Prompt is currently in the Alpha release phase. It is being written to be incorporated into DNN Core. Because of this, the installation cannot create an icon on the Persona Bar itself. To install the icon, follow the [manual installation steps](https://github.com/dnndev/Dnn.AdminExperience.Extensions/wiki/Installing-the-Prompt-Icon-Manually).
  
