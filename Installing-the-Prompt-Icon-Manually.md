@@ -5,7 +5,7 @@ We believe Prompt will become a fundamental tool for DNN Admins going forward. A
 ## Download the Following Files
 
 * CSS File
- * [Persona Bar 'main.css' file](https://raw.githubusercontent.com/dnndev/Dnn.AdminExperience.Library/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/css/main.css)
+ * [Persona Bar 'main.css'](https://raw.githubusercontent.com/dnndev/Dnn.AdminExperience.Library/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/css/main.css)
 
 * SVG Files 
  * [nav_prompt.svg](https://github.com/dnndev/Dnn.AdminExperience.Library/blob/0d0c4c125c11abfcb29b83bee8874fc0cb227346/src/Modules/UI/Dnn.PersonaBar.UI/admin/personaBar/images/nav_prompt.svg)
